@@ -1,16 +1,50 @@
-# test
+# Flutter Infinite Scroll with BLoC
 
-A new Flutter project.
+A Flutter application demonstrating API integration, infinite scrolling (lazy loading), and BLoC state management using a clean project structure.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Fetches products from the DummyJSON API
+- Infinite scrolling with pagination
+- BLoC for state management
+- Clean Architecture
+- Dependency Injection using GetIt
+- Loading and error handling
 
-A few resources to get you started if this is your first Flutter project:
+## Project Structure
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+```
+lib/
+├── core
+├── data
+├── domain
+├── presentation
+└── main.dart
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+- Flutter
+- flutter_bloc
+- get_it
+- http
+- equatable
+
+## API Used
+
+```
+https://dummyjson.com/products
+```
+
+Pagination is implemented using the `limit` and `skip` query parameters.
+
+## Run the Project
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Author
+
+Raveena Naik
